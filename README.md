@@ -1,6 +1,6 @@
 IPTVITALIA
 # IPTVIT 🇮🇹  
-[![Version](https://img.shields.io/badge/version-26.8.1-blue.svg)](https://github.com/maginetweb-arch/TVITALIA)  
+[![Version](https://img.shields.io/badge/version-26.11.28-blue.svg)](https://github.com/maginetweb-arch/TVITALIA)  
 
 iptvit Lista dei canali tv in chiaro italiani
 
@@ -27,7 +27,7 @@ Lista | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/ma
 [6] Italia 1  
 [7] LA7  
 [8] TV8   
-[9] NOVE  :yellow_circle:     
+[9] NOVE  
 [20] 20  
 [21] Rai 4   
 [22] Iris  
@@ -39,32 +39,32 @@ Lista | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/ma
 [28] TV2000  
 [29] LA7 Cinema  
 [30] La 5  
-[31] Real Time  :yellow_circle:    
-[33] Food Network  :yellow_circle:  
+[31] Real Time      
+[33] Food Network    
 [34] Cine34  
 [35] Focus  
 [36] RTL 102.5  
-[37] Discovery Channel  :yellow_circle:    
-[38] Giallo  :yellow_circle:  
+[37] Discovery Channel      
+[38] Giallo    
 [39] Top Crime  
 [40] Boing  
-[41] K2  :yellow_circle:  
+[41] K2  :red_circle:  
 [42] Rai Gulp    
 [43] Rai Yoyo     
-[44] Frisbee  :yellow_circle:  
+[44] Frisbee  :red_circle:  
 [46] Cartoonito  
 [47] Super!  
 [48] Rai News 24   
 [49] Italia 2  
 [50] Sky TG24  
 [51] TGCOM 24  
-[52] DMAX  :yellow_circle:  
+[52] DMAX    
 [54] Rai Storia   
 [55] Mediaset Extra  
-[56] HGTV - Home&Garden  :yellow_circle:  
+[56] HGTV - Home&Garden    
 [57] Rai Scuola   
 [58] Rai Sport + HD   
-[59] Discovery Turbo  :yellow_circle:  
+[59] Discovery Turbo    
 [60] Sportitalia  
 [61] IL 61  
 [62] Donna TV  
@@ -97,7 +97,7 @@ Lista | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/ma
 [8XX] Rakuten Pluto selection  
 
 
-:yellow_circle: Funziona con Player Drm avanzati (non compatibile webplayer e vlc)
+:red_circle: Non disponibile
 
 Si prega di non richiedere inserimento di canali e soprattutto non inviare (nelle issue) link a piattaforme illegali o che condividono contenuti protetti o disponibili a pagamento, questa è una repository nata per rendere disponibile in maniera semplice le principali emittenti tv italiane disponibili in chiaro.
 
