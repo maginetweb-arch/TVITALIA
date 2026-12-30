@@ -5,7 +5,7 @@ IPTVITALIA
 iptvit Lista dei canali tv in chiaro italiani
 
 IPTV-Italia
-Questa repository contiene i link ai principali canali TV italiani in file m3u playlist. I link sono quelli utilizzati pubblicamente dagli stream ufficiali, e sono visibili legalmente soltanto in Italia.  I link non funzionanti saranno aggiornati appena possibile, nuovi canali potrebbero essere aggiunti solo se giudicati interessanti comunque l idea è quella di tenere la lista pulita ed evitare canali inutili (a nostra discrezione)
+Questa repository contiene i link ai principali canali TV italiani in file m3u playlist. I link sono quelli utilizzati pubblicamente dagli stream ufficiali, e sono visibili legalmente soltanto in Italia.
 
 Iptv Player Smart Tv
 Lista | https://tileotv.github.io/TVITALIA/iptvit.m3u
@@ -97,7 +97,7 @@ Lista | https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/iptvi
 
 :red_circle: Non disponibile
 
-Si prega di non richiedere inserimento di canali e soprattutto non inviare (nelle issue) link a piattaforme illegali o che condividono contenuti protetti o disponibili a pagamento, questa è una repository nata per rendere disponibile in maniera semplice le principali emittenti tv italiane disponibili in chiaro.
+Si prega di non richiedere inserimento di canali e soprattutto non inviare (nelle issue) link a piattaforme illegali o che condividono contenuti protetti o disponibili a pagamento, o emittente estere  questa è una repository nata per rendere disponibile in maniera semplice le principali emittenti tv italiane disponibili in chiaro.
 
 Oltre ai principali canali tv nazionali verranno aggiunti alcuni canali degni di nota che hanno una programmazione di interesse (a nostra discrezione).
 
