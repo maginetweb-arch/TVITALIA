@@ -8,10 +8,10 @@ IPTV-Italia
 Questa repository contiene i link ai principali canali TV italiani in file m3u playlist. I link sono quelli utilizzati pubblicamente dagli stream ufficiali, e sono visibili legalmente soltanto in Italia.  I link non funzionanti saranno aggiornati appena possibile, nuovi canali potrebbero essere aggiunti solo se giudicati interessanti comunque l idea è quella di tenere la lista pulita ed evitare canali inutili (a nostra discrezione)
 
 Iptv Player Smart Tv
-Lista | https://maginetweb-arch.github.io/tileoplayer/tvita.m3u
+Lista | https://tileotv.github.io/TVITALIA/iptvit.m3u
 
 Smartphone Tablet Android e Apple
-Lista | https://maginetweb-arch.github.io/tileoplayer/atvita.m3u
+Lista | https://tileotv.github.io/TVITALIA/iptvit2.m3u
 
 Raw List
 Lista | https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/iptvit.m3u
