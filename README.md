@@ -91,9 +91,7 @@ Lista | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/ma
 [801] Super SIX  
 [802] Euro TV  
 [803] Iunior TV  
-[804] Rete Mia  
-[805] 7Gold er  
-[899] Radio TV Serie A   
+[804] Rete Mia   
 [8XX] Rakuten Pluto selection  
 
 
