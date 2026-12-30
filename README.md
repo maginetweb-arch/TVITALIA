@@ -1,6 +1,6 @@
 IPTVITALIA
 # IPTVIT 🇮🇹  
-[![Version](https://img.shields.io/badge/version-26.11.28-blue.svg)](https://github.com/maginetweb-arch/TVITALIA)  
+[![Version](https://img.shields.io/badge/version-26.12.30-blue.svg)](https://github.com/maginetweb-arch/TVITALIA)  
 
 iptvit Lista dei canali tv in chiaro italiani
 
@@ -48,10 +48,10 @@ Lista | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/ma
 [38] Giallo    
 [39] Top Crime  
 [40] Boing  
-[41] K2  :red_circle:  
+[41] K2  
 [42] Rai Gulp    
 [43] Rai Yoyo     
-[44] Frisbee  :red_circle:  
+[44] Frisbee  
 [46] Cartoonito  
 [47] Super!  
 [48] Rai News 24   
