@@ -14,7 +14,7 @@ Smartphone Tablet Android e Apple
 Lista | https://maginetweb-arch.github.io/tileoplayer/atvita.m3u
 
 Raw List
-Lista | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/iptvit.m3u
+Lista | https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/iptvit.m3u
 
 
 📺 - Canali disponibili 
